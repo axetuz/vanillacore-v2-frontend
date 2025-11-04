@@ -1,0 +1,13 @@
+module.exports = {
+    apps: [
+      {
+        name: "nuxt-app",
+        script: ".output/server/index.mjs",
+        env: {
+          NITRO_HOST: "45.133.251.0",
+          NITRO_PORT: "5478",
+        },
+      },
+    ],
+  };
+  
